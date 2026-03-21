@@ -1,11 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Una Sola Palabra</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="#">Una Sola Palabra</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#inicio">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#diarios">Libros</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Comprar</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="intro">
+            <div class="intro-content">
+                <h1>Una Sola Palabra</h1>
+
+                <p>
+                    Empezar a seleccionar las poesías de cada uno de los libros editados, la tarea no fué nada fácil...
+                </p>
+            </div>
+        </section>
+
+        <section id="diarios" class="py-5">
+            <h2 class="text-center mb-5">Libros</h2>
+
+            <div class="container">
+                <div class="row text-center">
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card border-0">
+                            <img src="img/libro1.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">EN LA PATRIA DE TU PIEL</h5>
+                                <p class="precio">$10.50</p>
+                                <a href="#detalle-libro" class="btn btn-success">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card border-0">
+                            <img src="img/libro2.png" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">UNA SOLA PALABRA</h5>
+                                <p class="precio">$12.00</p>
+                                <a href="#detalle-libro" class="btn btn-success">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card border-0">
+                            <img src="img/libro3.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">MUNDO INTERIOR</h5>
+                                <p class="precio">$12.00</p>
+                                <a href="#detalle-libro" class="btn btn-success">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="detalle-libro" class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-md-5">
+                        <img src="img/libro2.png" class="img-fluid">
+                    </div>
+
+                    <div class="col-md-7">
+                        <h2>UNA SOLA PALABRA. ANTOLOGÍA POÉTICA</h2>
+
+                        <ul class="list-unstyled">
+                            <li><strong>Materia:</strong> 116</li>
+                            <li><strong>Peso:</strong> 328</li>
+                            <li><strong>Año:</strong> 2016</li>
+                            <li><strong>Autor:</strong> Campos Martínez</li>
+                            <li><strong>Páginas:</strong> 276</li>
+                        </ul>
+
+                        <h3 class="precio">$12.00</h3>
+
+                        <select class="form-select w-50 mb-3">
+                            <option>1</option>
+                            <option>2</option>
+                        </select>
+
+                        <button class="btn btn-success w-100">Agregar</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
